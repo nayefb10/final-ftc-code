@@ -20,8 +20,6 @@ import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import org.firstinspires.ftc.teamcode.nathannayef.ExtremitiesMotors;
 import org.firstinspires.ftc.teamcode.pedro.PedroPath;
 
-import java.util.concurrent.CompletableFuture;
-
 @Autonomous(name = "AutoPath", group = "Autonomous")
 public class PedroPath extends LinearOpMode {
 
